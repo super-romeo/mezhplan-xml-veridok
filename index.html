@@ -8,6 +8,10 @@
 <meta name="description" content="Для кадастровых инженеров и бюро: межевой план собирается в XML по действующей схеме Росреестра и проверяется на соответствие схеме перед подачей.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="variant.css">
 <script src="smoke.js" defer></script>
 <!-- faq-jsonld:start -->
 <script type="application/ld+json">
@@ -62,38 +66,68 @@
 </head>
 <body>
 
-<header><div class="wrap">
-  <div class="logo"><a href="index.html" data-ev="click_logo_home">XML межевого плана</a></div>
-  <nav class="top"><a href="#chto" data-ev="click_nav_chto">Что вы получаете</a><a href="price.html" data-ev="click_nav_cena">Цена</a><a href="#primer" data-ev="click_nav_primer">Пример</a><a href="#start" data-ev="click_nav_start">Начать</a></nav>
+<header><div class="shell">
+  <a class="home" href="index.html" data-ev="click_logo_home">XML межевого плана</a>
+  <nav><a href="#chto" data-ev="click_nav_chto">Что вы получаете</a><a href="price.html" data-ev="click_nav_cena">Цена</a><a href="#primer" data-ev="click_nav_primer">Пример</a><a href="#start" data-ev="click_nav_start">Начать</a></nav>
 </div></header>
 
-<div class="wrap">
-  <div class="hero">
-    <h1>Межевой план в XML по действующей схеме Росреестра — собран и проверен до подачи</h1>
-    <p class="sub">Для кадастровых инженеров и небольших кадастровых бюро: вы вносите сведения об участках, контурах, частях и характерных точках, а получаете XML-файл межевого плана, проверенный на соответствие действующей схеме, и список того, что нужно поправить.</p>
-    <a class="cta" href="price.html" data-ev="cta_click">Узнать стоимость и тарифы</a>
-    <p class="cta-note">Ранний доступ · Оплата на этой странице пока не принимается</p>
-  </div>
+<main class="shell">
+  <section class="split">
+    <div class="stack">
+      <p class="meta rise"><span class="dot"></span> Для кадастровых инженеров</p>
+      <h1 class="rise" style="--i:1" data-len="long">Межевой план в XML по действующей схеме Росреестра&nbsp;<span class="soft">— собран и проверен до подачи</span></h1>
+      <p class="rise" style="--i:2">Для кадастровых инженеров и небольших кадастровых бюро: вы вносите сведения об участках, контурах, частях и характерных точках, а получаете XML-файл межевого плана, проверенный на соответствие действующей схеме, и список того, что нужно поправить.</p>
+      <a class="button rise" style="--i:3" href="price.html" data-ev="cta_click">Узнать стоимость и тарифы</a>
+      <p class="meta rise" style="--i:4">Ранний доступ · Оплата на этой странице пока не принимается</p>
+    </div>
+    <figure class="window rise" style="--i:2"><svg aria-hidden="true" focusable="false" class="shot" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><rect x="80" y="80" width="1040" height="640" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="120" y="155" font-size="40" fill="#0a1524" font-weight="600">Межевой план</text><line x1="120" y1="196" x2="1080" y2="196" fill="none" stroke="#dde2ea" stroke-width="3" /><rect x="120" y="240" width="48" height="48" rx="10" fill="#dfe8f7" /><polyline points="132,266 140,274 156,256" fill="none" stroke="#12397a" stroke-width="4" /><text x="190" y="274" font-size="30" fill="#0a1524">Характерные точки</text><rect x="120" y="350" width="48" height="48" rx="10" fill="#dfe8f7" /><text x="190" y="384" font-size="30" fill="#0a1524">Схеме Росреестра</text><rect x="120" y="460" width="48" height="48" rx="10" fill="#dfe8f7" /><text x="190" y="494" font-size="30" fill="#0a1524">До отправки</text><rect x="120" y="570" width="48" height="48" rx="10" fill="#dfe8f7" /><text x="190" y="604" font-size="30" fill="#0a1524">Без установки</text><rect x="700" y="240" width="370" height="420" rx="20" fill="#dfe8f7" /><text x="730" y="300" font-size="32" fill="#0a1524" font-weight="600">До подачи</text><circle cx="880" cy="480" r="90" fill="#ffffff" stroke="#12397a" stroke-width="8" /><polyline points="830,480 860,516 940,430" fill="none" stroke="#12397a" stroke-width="10" /></svg></figure>
+    <dl class="facts">
+      <div><dt>Для</dt><dd>Кадастровых инженеров</dd></div>
+      <div><dt>Файл</dt><dd>XML-файл межевого плана</dd></div>
+      <div><dt>Как</dt><dd>Вносите сведения об участках</dd></div>
+      <div><dt>Доступ</dt><dd>Ранний доступ</dd></div>
+    </dl>
+  </section>
 
   <section id="chto" data-view="features_view">
-    <h2>Что вы получаете</h2>
-    <div class="grid">
-      <div class="card"><b>Сведения о земельных участках</b><span>Участки, контуры, части и характерные точки в одной форме.</span><br><a class="btn" href="price.html" data-ev="feature_dannye">Мне это нужно</a></div>
-      <div class="card"><b>XML по схеме Росреестра</b><span>Файл собирается по действующей XML-схеме.</span><br><a class="btn" href="price.html" data-ev="feature_xml">Мне это нужно</a></div>
-      <div class="card"><b>Проверка до подачи</b><span>Несоответствия схеме видны до отправки, а не после отказа.</span><br><a class="btn" href="price.html" data-ev="feature_proverka">Мне это нужно</a></div>
-      <div class="card"><b>В браузере</b><span>Работает в браузере, без установки программы на компьютер.</span><br><a class="btn" href="price.html" data-ev="feature_brauzer">Мне это нужно</a></div>
+    <div class="stack"><h2>Что вы получаете</h2></div>
+    <div class="bento">
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="70" y="56" width="660" height="488" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="108" y="128" font-size="30" fill="#0a1524" font-weight="600">Характерные точки</text><text x="108" y="176" font-size="28" fill="#566174">в одной форме</text><rect x="120" y="230" width="48" height="48" rx="10" fill="#ffffff" stroke="#12397a" stroke-width="3" /><polyline points="132,256 140,266 156,246" fill="none" stroke="#12397a" stroke-width="4" /><rect x="190" y="242" width="340" height="24" rx="8" fill="#dde2ea" /><rect x="120" y="320" width="48" height="48" rx="10" fill="#ffffff" stroke="#12397a" stroke-width="3" /><polyline points="132,346 140,356 156,336" fill="none" stroke="#12397a" stroke-width="4" /><rect x="190" y="332" width="260" height="24" rx="8" fill="#dde2ea" /><rect x="120" y="410" width="48" height="48" rx="10" fill="#ffffff" stroke="#12397a" stroke-width="3" /><rect x="190" y="422" width="300" height="24" rx="8" fill="#dde2ea" /></svg></div>
+        <h3>Сведения о земельных участках</h3><p>Участки, контуры, части и характерные точки в одной форме.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_dannye">Мне это нужно</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="70" y="56" width="660" height="488" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="108" y="128" font-size="30" fill="#0a1524" font-weight="600">Схеме Росреестра</text><text x="108" y="176" font-size="28" fill="#566174">XML-схеме</text><rect x="140" y="220" width="520" height="270" rx="12" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><rect x="180" y="260" width="300" height="22" rx="8" fill="#dde2ea" /><rect x="180" y="308" width="220" height="22" rx="8" fill="#b9c3d2" /><rect x="180" y="356" width="360" height="22" rx="8" fill="#dde2ea" /><rect x="180" y="404" width="160" height="22" rx="8" fill="#b9c3d2" /><circle cx="590" cy="270" r="28" fill="#dfe8f7" /><polyline points="576,270 586,282 608,256" fill="none" stroke="#12397a" stroke-width="4" /></svg></div>
+        <h3>XML по схеме Росреестра</h3><p>Файл собирается по действующей XML-схеме.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_xml">Мне это нужно</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="70" y="56" width="660" height="488" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="108" y="128" font-size="30" fill="#0a1524" font-weight="600">Проверка до подачи</text><text x="108" y="176" font-size="28" fill="#566174">до отправки</text><rect x="120" y="230" width="420" height="56" rx="12" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><rect x="120" y="320" width="360" height="56" rx="12" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><rect x="120" y="410" width="400" height="56" rx="12" fill="#dfe8f7" stroke="#dde2ea" stroke-width="2" /><polygon points="600,320 640,320 640,300 680,340 640,380 640,360 600,360" fill="#12397a" /><line x1="560" y1="300" x2="560" y2="400" fill="none" stroke="#12397a" stroke-width="4" /></svg></div>
+        <h3>Проверка до подачи</h3><p>Несоответствия схеме видны до отправки, а не после отказа.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_proverka">Мне это нужно</a>
+      </article>
+      <article class="tile stack reveal">
+        <div class="art"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#eef2f7" /><rect x="70" y="56" width="660" height="488" rx="22" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="108" y="128" font-size="36" fill="#0a1524" font-weight="600">В браузере</text><text x="108" y="176" font-size="28" fill="#566174">без установки</text><rect x="250" y="210" width="300" height="300" rx="36" fill="#ffffff" stroke="#0a1524" stroke-width="4" /><rect x="274" y="246" width="252" height="200" rx="8" fill="#eef2f7" /><rect x="290" y="270" width="180" height="36" rx="12" fill="#dfe8f7" /><rect x="330" y="324" width="170" height="36" rx="12" fill="#ffffff" stroke="#dde2ea" stroke-width="2" /><circle cx="400" cy="478" r="10" fill="#12397a" /></svg></div>
+        <h3>В браузере</h3><p>Работает в браузере, без установки программы на компьютер.</p>
+        <a class="button quiet" href="price.html" data-ev="feature_brauzer">Мне это нужно</a>
+      </article>
     </div>
   </section>
 
-  <section id="primer" data-view="example_view">
-    <h2>Пример (вымышленные данные)</h2>
-    <p class="fine">Кадастровый инженер в небольшом городе готовит межевой план на раздел участка на два. Координаты характерных точек он загружает из файла съёмки, а сведения о новых участках вносит в форму. Перед выгрузкой сервис сообщает, что у одного из образуемых участков не указано разрешённое использование. Инженер дополняет сведения, выгружает XML и отправляет его вместе с подписью.</p>
-    <a class="cta" href="price.html" data-ev="click_cta_after_example">Выбрать тариф</a>
+  <section id="primer" data-view="example_view" class="split flip">
+    <div class="stack">
+      <h2>Пример</h2>
+      <p>Кадастровый инженер в небольшом городе готовит межевой план на раздел участка на два. Координаты характерных точек он загружает из файла съёмки, а сведения о новых участках вносит в форму. Перед выгрузкой сервис сообщает, что у одного из образуемых участков не указано разрешённое использование. Инженер дополняет сведения, выгружает XML и отправляет его вместе с подписью.</p>
+    <a class="button" href="price.html" data-ev="click_cta_after_example">Выбрать тариф</a>
+    </div>
+<svg aria-hidden="true" focusable="false" class="shot reveal" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#eef2f7" /><line x1="240" y1="150" x2="960" y2="150" fill="none" stroke="#dde2ea" stroke-width="6" /><circle cx="240" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="240" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">Раздел</text><circle cx="600" cy="150" r="22" fill="#ffffff" stroke="#12397a" stroke-width="6" /><text x="600" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">Из файла</text><circle cx="960" cy="150" r="22" fill="#12397a" stroke="#12397a" stroke-width="6" /><text x="960" y="230" font-size="32" fill="#0a1524" font-weight="600" text-anchor="middle">Подписью</text><rect x="120" y="300" width="960" height="420" rx="24" fill="#ffffff" stroke="#dde2ea" stroke-width="3" /><text x="170" y="380" font-size="36" fill="#0a1524" font-weight="600">Разрешённое использование</text><text x="170" y="660" font-size="30" fill="#566174">Выгружает XML</text><rect x="170" y="440" width="520" height="28" rx="8" fill="#dde2ea" /><rect x="170" y="500" width="400" height="28" rx="8" fill="#12397a" /><rect x="170" y="560" width="460" height="28" rx="8" fill="#dde2ea" /></svg>
   </section>
 <!-- seo-tekst:start -->
-  <section id="opis">
-    <h2>Как это работает</h2>
-    <p>Межевой план подаётся в Росреестр в электронном виде — XML-файлом, составленным по утверждённой Росреестром схеме. Если файл не соответствует схеме, его не принимают, и кадастровому инженеру приходится искать ошибку и подавать документы заново.</p>
+  <section id="opis" class="split flip">
+    <div class="stack"><h2>Как это работает</h2></div>
+    <div class="stack">
+      <p>Межевой план подаётся в Росреестр в электронном виде — XML-файлом, составленным по утверждённой Росреестром схеме. Если файл не соответствует схеме, его не принимают, и кадастровому инженеру приходится искать ошибку и подавать документы заново.</p>
     <p>Для подготовки таких файлов кадастровые инженеры обычно покупают и устанавливают программу на компьютер, продлевают лицензию каждый год и обновляют её, когда меняется схема. Для частного инженера или бюро из двух-трёх человек это ещё одна статья расходов и ещё одна программа, за которой нужно следить.</p>
     <p>Сервис формирует XML межевого плана в браузере. Ничего не нужно устанавливать: инженер входит в кабинет с любого компьютера, и все его межевые планы хранятся там же.</p>
     <p>Работа начинается с вида кадастровых работ: образование участка, раздел, объединение, перераспределение, уточнение границ, образование части участка. От этого зависит, какие разделы межевого плана нужно заполнить.</p>
@@ -108,31 +142,34 @@
     <p>Сервис рассчитан на кадастровых инженеров и небольшие кадастровые бюро в России. Сейчас он в подготовке: сначала мы проверяем, нужен ли он кадастровым инженерам.</p>
     <p>Сведения об участках и их правообладателях используются только для подготовки межевого плана и не передаются третьим лицам.</p>
     <p>Сервис формирует файл по сведениям, которые вносит инженер; за содержание межевого плана и его подачу отвечает кадастровый инженер.</p>
+    </div>
   </section>
   <section id="faq">
-    <h2>Вопросы и ответы</h2>
-    <h3>Для кого сервис?</h3>
-    <p>Для кадастровых инженеров и небольших кадастровых бюро, которые готовят межевые планы.</p>
-    <h3>Нужно ли устанавливать программу?</h3>
-    <p>Нет. Сервис работает в браузере, межевые планы хранятся в вашем кабинете.</p>
-    <h3>По какой схеме собирается XML?</h3>
-    <p>По действующей XML-схеме Росреестра; файл проверяется на соответствие ей до выгрузки.</p>
-    <h3>Сервис сам подаёт межевой план?</h3>
-    <p>Нет. Вы скачиваете XML, подписываете своей подписью и подаёте сами.</p>
-    <h3>Можно уже пользоваться?</h3>
-    <p>Пока нет. Сервис в подготовке, и мы проверяем, нужен ли он кадастровым инженерам.</p>
+    <div class="stack"><h2>Вопросы и ответы</h2></div>
+    <div class="rows">
+      <div class="split flip"><h3>Для кого сервис?</h3><p>Для кадастровых инженеров и небольших кадастровых бюро, которые готовят межевые планы.</p></div>
+      <div class="split flip"><h3>Нужно ли устанавливать программу?</h3><p>Нет. Сервис работает в браузере, межевые планы хранятся в вашем кабинете.</p></div>
+      <div class="split flip"><h3>По какой схеме собирается XML?</h3><p>По действующей XML-схеме Росреестра; файл проверяется на соответствие ей до выгрузки.</p></div>
+      <div class="split flip"><h3>Сервис сам подаёт межевой план?</h3><p>Нет. Вы скачиваете XML, подписываете своей подписью и подаёте сами.</p></div>
+      <div class="split flip"><h3>Можно уже пользоваться?</h3><p>Пока нет. Сервис в подготовке, и мы проверяем, нужен ли он кадастровым инженерам.</p></div>
+    </div>
   </section>
 <!-- seo-tekst:end -->
-  <section id="start" data-view="start_view">
-    <h2>Начните межевой план</h2>
-    <p><label>Какие работы<br><select data-ev-focus="form_start" style="margin-top:6px;padding:8px;font-size:16px"><option value="">— выберите —</option><option>Образование участка</option><option>Раздел или объединение</option><option>Уточнение границ</option><option>Образование части</option></select></label></p>
-    <a class="cta" href="price.html" data-ev="form_submit_click">Начать</a>
+  <section id="start" data-view="start_view" class="split">
+    <div class="stack">
+      <h2>Начните межевой план</h2>
+    </div>
+    <div class="tile stack">
+      <label>Какие работы<select data-ev-focus="form_start"><option value="">— выберите —</option><option>Образование участка</option><option>Раздел или объединение</option><option>Уточнение границ</option><option>Образование части</option></select></label>
+      <a class="button" href="price.html" data-ev="form_submit_click">Начать</a>
+    </div>
   </section>
-</div>
+</main>
 
-<footer><div class="wrap">
+<footer><div class="shell">
+  <p><b>XML межевого плана</b></p>
   <p>Оператор: ИП Гудев Роман, ИНН 615007167949 &middot; <a href="privacy.html" data-ev="click_legal_privacy">Политика обработки персональных данных</a></p>
-  <p class="muted">XML по сведениям, которые вносит инженер. За содержание межевого плана и его подачу отвечает кадастровый инженер.</p>
+  <p>XML по сведениям, которые вносит инженер. За содержание межевого плана и его подачу отвечает кадастровый инженер.</p>
 </div></footer>
 
 </body>
